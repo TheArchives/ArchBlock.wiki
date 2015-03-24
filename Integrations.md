@@ -10,7 +10,7 @@ If you would like a plugin to be supported by ArchBlock, or have written a plugi
 ### Plugins supported by ArchBlock
 
 * [WorldEdit](http://dev.bukkit.org/bukkit-plugins/worldedit/)
-    * WorldEdit cuboid selections are supported for the */setowner command*
+    * WorldEdit cuboid selections are supported for the **/setowner** command
 * [WorldGuard](http://dev.bukkit.org/bukkit-plugins/worldguard/)
     * Along with [WGCustomFlags](http://dev.bukkit.org/bukkit-plugins/worldguard-custom-flags/), this allows you to define WorldGuard regions where block protection is ignored
         * Simply set the `bypass-protection` flag to `true` on any region that should ignore ArchBlock's protections
