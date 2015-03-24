@@ -1,0 +1,21 @@
+Welcome to the ArchBlock wiki! This wiki will serve as your go-to source of documentation.
+
+**Contents**
+
+* [Installation](Installation)
+* [Configuration](Configuration)
+* [Usage, commands and permissions](Usage)
+
+---
+
+You can also find us [on BukkitDev](http://dev.bukkit.org/bukkit-plugins/archblock/). We're working on a SpigotMC release as well.
+
+---
+
+On my network, we used to use a plugin named [WatchBlock](http://dev.bukkit.org/bukkit-plugins/watchblock-refired/) to provide a solid block-based protection system for our players. I decompiled it in the hopes of fixing it up myself, but the code was old and complicated and it was simply easier to rewrite the plugin.
+
+The below image is what I consider [proof that WatchBlock has been abandoned](http://dev.bukkit.org/bukkit-plugins/watchblock-refired/?comment=98). If the devs of WatchBlock have any issues with my plugin, they're welcome to contact me.
+
+![](http://i.imgur.com/9LZbJU4.png)
+
+I'd like to give a huge shout-out to [slade87](http://dev.bukkit.org/profiles/slade87/) for creating the original WatchBlock, and [enigma617](http://dev.bukkit.org/profiles/enigma617/) for picking up the slack when slade87 could no longer work on it. They developed a fantastic plugin, and without them, we would not have been inspired to write ArchBlock.
