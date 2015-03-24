@@ -1,6 +1,3 @@
-Developer Guide
-===============
-
 **Quick links**: [Maven repo](http://cherry.gserv.me/repos/maven/) | [Ivy repo](http://cherry.gserv.me/repos/ivy/) | [JavaDocs](http://cherry.gserv.me/docs/com.archivesmc.archblock/) | [Valid Git tags](https://github.com/TheArchives/ArchBlock/tags)
 
 So, you're looking to integrate your plugin with ArchBlock? Look no further!
