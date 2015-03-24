@@ -5,6 +5,8 @@ There are two types of integrations.
 * Plugins directly supported by ArchBlock
 * Plugins that use ArchBlock's API
 
+If you would like a plugin to be supported by ArchBlock, or have written a plugin that uses ArchBlock's API, please [raise a ticket](https://github.com/TheArchives/ArchBlock/issues) and I'll include it here.
+
 ### Plugins supported by ArchBlock
 
 * [WorldEdit](http://dev.bukkit.org/bukkit-plugins/worldedit/)
