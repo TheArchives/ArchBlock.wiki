@@ -1,4 +1,4 @@
-Quick links: [[Home]] | [[Configuration >>|Configuration]]
+[[Home]] | [[Configuration >>|Configuration]]
 
 Right now, ArchBlock requires a few other plugins to work correctly. If there is a demand for it, I will make these dependencies optional, but for now they are all required.
 
@@ -19,4 +19,4 @@ Once you have installed all the dependencies you need, please do the following.
 5. Finally, start your server again.
     * If you're doing a WatchBlock migration, you will want to remove the WatchBlock plugin when it's finished. Don't forget to also disable migration in your ArchBlock configuration!
 
-Quick links: [[Home]] | [[Configuration >>|Configuration]]
+[[Home]] | [[Configuration >>|Configuration]]
