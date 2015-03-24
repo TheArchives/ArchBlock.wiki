@@ -13,4 +13,4 @@ If you've managed to break your configuration, you can find the latest version o
 * **migrate** - Set this to **true** if you want to migrate your WatchBlock data. See the next section for more information on that.
 * **version** - Don't touch this. This value is used for automated configuration migrations, and will be updated automatically along with the plugin. If you edit this, you'll probably break your config.
 
-[[<< Installation|Installation]] | [[Home]] | [[Usage >>|Usage]]
+[<< Installation](Installation) | [[Home]] | [[Usage >>|Usage]]
