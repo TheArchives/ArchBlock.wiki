@@ -14,7 +14,7 @@ Welcome to the ArchBlock wiki! This wiki will serve as your go-to source of docu
 
 ---
 
-You can also find us [on BukkitDev](http://dev.bukkit.org/bukkit-plugins/archblock/). We're working on a SpigotMC release as well.
+You can also find ArchBlock on [BukkitDev](http://dev.bukkit.org/bukkit-plugins/archblock/) and [SpigotMC](http://www.spigotmc.org/resources/archblock.5222/).
 
 ---
 
