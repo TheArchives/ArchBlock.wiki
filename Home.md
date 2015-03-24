@@ -2,9 +2,9 @@ Welcome to the ArchBlock wiki! This wiki will serve as your go-to source of docu
 
 **Contents**
 
-* [Installation](Installation)
-* [Configuration](Configuration)
-* [Usage, commands and permissions](Usage)
+* [[Installation]]
+* [[Configuration]]
+* [[Usage, commands and permissions|Usage]]
 
 ---
 
