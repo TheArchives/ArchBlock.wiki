@@ -7,12 +7,12 @@ There are two types of integrations.
 
 ### Plugins supported by ArchBlock
 
-* WorldEdit
+* [WorldEdit](http://dev.bukkit.org/bukkit-plugins/worldedit/)
     * WorldEdit cuboid selections are supported for the */setowner command*
-* WorldGuard
-    * Along with WGCustomFlags, this allows you to define WorldGuard regions where block protection is ignored
+* [WorldGuard](http://dev.bukkit.org/bukkit-plugins/worldguard/)
+    * Along with [WGCustomFlags](http://dev.bukkit.org/bukkit-plugins/worldguard-custom-flags/), this allows you to define WorldGuard regions where block protection is ignored
         * Simply set the `bypass-protection` flag to `true` on any region that should ignore ArchBlock's protections
-* WatchBlock Refired
+* [WatchBlock Refired](http://dev.bukkit.org/bukkit-plugins/watchblock-refired/)
     * ArchBlock supports data migration from WatchBlock
         * We require the plugin to be loaded as the migration steps pull information directly from it
 
