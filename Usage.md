@@ -2,7 +2,7 @@
 
 Once you've set up and migrated any data that you wanted to migrate, you're done. Blocks are automatically protected when placed, unprotected when destroyed by someone that has permission to do so, and players may manage their friends list with no extra permissions. Additionally, your staff may be granted permission to the admin commands and to edit any blocks, regardless of their protection status.
 
-Any player may also left-click or right-click a block with a wooden sword to see who own that block, if anyone. We find that players tend to break blocks to see who owns them, so this seemed like a better solution.
+Any player may also left-click or right-click a block with a wooden sword to see who owns that block, if anyone. We find that players tend to break blocks to see who owns them, so this seemed like a better solution.
 
 Please note that any users referred to in commands below must have **joined the server at least once**, or been **imported from WatchBlock's data files**.
 
