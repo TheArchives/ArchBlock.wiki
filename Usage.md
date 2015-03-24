@@ -1,3 +1,5 @@
+[<< Migration](Migration) | [[Home]] | [[Integrations >>|Integrations]]
+
 Once you've set up and migrated any data that you wanted to migrate, you're done. Blocks are automatically protected when placed, unprotected when destroyed by someone that has permission to do so, and players may manage their friends list with no extra permissions. Additionally, your staff may be granted permission to the admin commands and to edit any blocks, regardless of their protection status.
 
 Any player may also left-click or right-click a block with a wooden sword to see who own that block, if anyone. We find that players tend to break blocks to see who owns them, so this seemed like a better solution.
@@ -36,3 +38,5 @@ The following commands are functionally similar to the user commands, but they m
 * **/friend <player> <friend>** - Add <friend> to <player>'s friends list
 * **/unfriend <player> <friend>** - Remove <friend> from <player>'s friends list
 * **/friends <player>** - List all the users on <player>'s friends list
+
+[<< Migration](Migration) | [[Home]] | [[Integrations >>|Integrations]]
