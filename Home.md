@@ -4,7 +4,9 @@ Welcome to the ArchBlock wiki! This wiki will serve as your go-to source of docu
 
 * [[Installation]]
 * [[Configuration]]
+* [[WatchBlock data migration|Migration]]
 * [[Usage, commands and permissions|Usage]]
+* [[Plugin integrations|Integrations]]
 
 ---
 
