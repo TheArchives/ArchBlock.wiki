@@ -14,6 +14,7 @@ If you would like a plugin to be supported by ArchBlock, or have written a plugi
 * [WorldGuard](http://dev.bukkit.org/bukkit-plugins/worldguard/)
     * Along with [WGCustomFlags](http://dev.bukkit.org/bukkit-plugins/worldguard-custom-flags/), this allows you to define WorldGuard regions where block protection is ignored
         * Simply set the `bypass-protection` flag to `true` on any region that should ignore ArchBlock's protections
+        * If you want to disable protection for an entire world, simply set the `bypass-protection` flag in the `__global__` region for that world to `true`
 * [WatchBlock Refired](http://dev.bukkit.org/bukkit-plugins/watchblock-refired/)
     * ArchBlock supports data migration from WatchBlock
         * We require the plugin to be loaded as the migration steps pull information directly from it
