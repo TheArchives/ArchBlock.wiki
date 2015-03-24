@@ -8,6 +8,10 @@ Welcome to the ArchBlock wiki! This wiki will serve as your go-to source of docu
 * [[Usage, commands and permissions|Usage]]
 * [[Plugin integrations|Integrations]]
 
+**For developers**
+
+* [[Developer documentation|Development]]
+
 ---
 
 You can also find us [on BukkitDev](http://dev.bukkit.org/bukkit-plugins/archblock/). We're working on a SpigotMC release as well.
