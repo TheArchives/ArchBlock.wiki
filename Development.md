@@ -58,7 +58,7 @@ dependencies {
 
 ```
 I couldn't come up with enough information on how to use Ant through
-googling; if anyone uses Ant then please submit a pull request!
+googling; if anyone uses Ant then please raise a ticket!
 ```
 
 Recommended code paths
