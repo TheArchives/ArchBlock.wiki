@@ -1,3 +1,5 @@
+[[<< Installation|Installation]] | [[Home]] | [[Usage >>|Usage]]
+
 If you've managed to break your configuration, you can find the latest version of the `config.yml` [right here](https://github.com/TheArchives/ArchBlock/blob/master/src/main/resources/config.yml). If you need the configuration for a specific version of ArchBlock, then [use the branch dropdown to select the correct tag](http://i.imgur.com/sYV5WXd.png).
 
 * **enabled** - This is set to **false** by default. Set it to **true** when you're sure all your configuration is correct. Doing so too early will cause  your server to crash on load, as the threadpool will keep trying to get a connection.
@@ -10,3 +12,5 @@ If you've managed to break your configuration, you can find the latest version o
     * **debug** - Set this to **true** for some extra debugging output. This can slow the server down considerably, so don't turn it on unless you're absolutely sure you need to.
 * **migrate** - Set this to **true** if you want to migrate your WatchBlock data. See the next section for more information on that.
 * **version** - Don't touch this. This value is used for automated configuration migrations, and will be updated automatically along with the plugin. If you edit this, you'll probably break your config.
+
+[[<< Installation|Installation]] | [[Home]] | [[Usage >>|Usage]]
