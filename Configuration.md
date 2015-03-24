@@ -1,4 +1,4 @@
-[[\<\< Installation|Installation]] | [[Home]] | [[Usage >>|Usage]]
+[<< Installation](Installation) | [[Home]] | [[Usage >>|Usage]]
 
 If you've managed to break your configuration, you can find the latest version of the `config.yml` [right here](https://github.com/TheArchives/ArchBlock/blob/master/src/main/resources/config.yml). If you need the configuration for a specific version of ArchBlock, then [use the branch dropdown to select the correct tag](http://i.imgur.com/sYV5WXd.png).
 
