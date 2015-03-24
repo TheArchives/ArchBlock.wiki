@@ -15,10 +15,10 @@ Permissions
 User commands
 -------------
 
-* **/friend <friend>** - Add a user to your friends list, giving them access to all of your blocks
+* **/friend [friend]** - Add a user to your friends list, giving them access to all of your blocks
 * **/friends** - List all the users on your friends list
-* **/unfriend <friend>** - Remove a user from your friends list, revoking their access to your blocks
-* **/transferblocks <player>** - Transfer ownership of all of your blocks to another player
+* **/unfriend [friend]** - Remove a user from your friends list, revoking their access to your blocks
+* **/transferblocks [player]** - Transfer ownership of all of your blocks to another player
     * Because of the nature of this command, the **archblock.transfer** permission is required to run it
 
 Staff commands
@@ -26,17 +26,17 @@ Staff commands
 
 The following commands may be run by any user that has the **archblock.admin** permission.
 
-* **/disownplayer <username>** - Disown all blocks belonging to a specific player
+* **/disownplayer [username]** - Disown all blocks belonging to a specific player
     * This may be useful to clean up after banning a player, for example
-* **/disownworld <world>** - Disown all blocks on a specific world
+* **/disownworld [world]** - Disown all blocks on a specific world
     * This may be useful to clean up the database when you remove or reset a world, for example
-* **/setowner <username>** - Create a WorldEdit cuboid selection, and use this command to set the owner of all the blocks that reside within that selection
-* **/transferplayer <username> <target>** - Transfer ownership of all of one player's blocks to another player
+* **/setowner [username]** - Create a WorldEdit cuboid selection, and use this command to set the owner of all the blocks that reside within that selection
+* **/transferplayer [username] [target]** - Transfer ownership of all of one player's blocks to another player
 
 The following commands are functionally similar to the user commands, but they may be run against other players. You cannot run these directly - They must be run by the console, a command block, a CraftIRC admin, or some other command sender.
 
-* **/friend <player> <friend>** - Add <friend> to <player>'s friends list
-* **/unfriend <player> <friend>** - Remove <friend> from <player>'s friends list
-* **/friends <player>** - List all the users on <player>'s friends list
+* **/friend [player] [friend]** - Add [friend] to [player]'s friends list
+* **/unfriend [player] [friend]** - Remove [friend] from [player]'s friends list
+* **/friends [player]** - List all the users on [player]'s friends list
 
 [<< Migration](Migration) | [[Home]] | [[Integrations >>|Integrations]]
