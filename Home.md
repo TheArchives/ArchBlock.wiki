@@ -4,7 +4,7 @@ Welcome to the ArchBlock wiki! This wiki will serve as your go-to source of docu
 
 I'm finding it quite difficult to obtain any feedback. I'd **really** appreciate if people could leave some feedback [on the Spigot forums](http://www.spigotmc.org/threads/archblock.56787/), [on Bukkitdev](http://dev.bukkit.org/bukkit-plugins/archblock/), or [in a GitHub ticket](https://github.com/TheArchives/ArchBlock/issues). Thanks.
 
-**Contents**
+# Contents
 
 * [[Installation]]
 * [[Configuration]]
@@ -12,11 +12,11 @@ I'm finding it quite difficult to obtain any feedback. I'd **really** appreciate
 * [[Usage, commands and permissions|Usage]]
 * [[Plugin integrations|Integrations]]
 
-**For developers**
+# For developers
 
 * [[Developer documentation|Development]]
 
----
+# Other stuff
 
 You can also find ArchBlock on [BukkitDev](http://dev.bukkit.org/bukkit-plugins/archblock/) and [SpigotMC](http://www.spigotmc.org/resources/archblock.5222/).
 
