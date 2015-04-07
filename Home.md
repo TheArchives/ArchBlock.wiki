@@ -1,5 +1,9 @@
 Welcome to the ArchBlock wiki! This wiki will serve as your go-to source of documentation.
 
+# Do you have any feedback?
+
+I'm finding it quite difficult to obtain any feedback. I'd **really** appreciate if people could leave some feedback [on the Spigot forums](http://www.spigotmc.org/threads/archblock.56787/), [on Bukkitdev](http://dev.bukkit.org/bukkit-plugins/archblock/), or [in a GitHub ticket](https://github.com/TheArchives/ArchBlock/issues). Thanks.
+
 **Contents**
 
 * [[Installation]]
