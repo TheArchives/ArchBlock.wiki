@@ -11,6 +11,7 @@ If you've managed to break your configuration, you can find the latest version o
     * **password** - The password to use when connecting to the database.
     * **debug** - Set this to **true** for some extra debugging output. This can slow the server down considerably, so don't turn it on unless you're absolutely sure you need to.
 * **migrate** - Set this to **true** if you want to migrate your WatchBlock data. See the next section for more information on that.
+* **language** - By default, this will use the system locale for translations, provided we have a translation available. You may also set this to the preferred language code - See #10 for more information on this.
 * **version** - Don't touch this. This value is used for automated configuration migrations, and will be updated automatically along with the plugin. If you edit this, you'll probably break your config.
 
 [<< Installation](Installation) | [[Home]] | [[Migration >>|Migration]]
