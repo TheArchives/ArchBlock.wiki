@@ -179,7 +179,7 @@ If your plugin requires ArchBlock to function, this may be the route for you.
           // ...
 
           if (!this.setupArchBlock()) {
-             this.getLogger.critical("This plugin requires ArchBlock to function properly!");
+             this.getLogger().critical("This plugin requires ArchBlock to function properly!");
              this.getServer().getPluginManager().disablePlugin(this);
              return;
           }
