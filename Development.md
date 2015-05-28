@@ -199,7 +199,7 @@ If your plugin requires ArchBlock to function, this may be the route for you.
   ```
 
 This is arguably a simpler path, but please don't take it unless your plugin is totally
-unable to function with ArchBlock.
+unable to function without ArchBlock.
 
 Using the API
 =============
