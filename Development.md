@@ -1,3 +1,11 @@
+# Warning!
+
+Since ArchBlock 0.1.1, in preparation for Sponge support, the API now takes a set of abstracted wrapper classes instead of plain Bukkit classes. You can find information on this [on the JavaDocs](http://cherry.gserv.me/docs/com.archivesmc.archblock/). Note that the Bukkit versions of these classes simply take the Bukkit equivalent as a single argument in the constructor.
+
+If you have plugins that already support this, **you will need to update them**. We apologise in advance for the annoyance this will inevitably cause, but it's a necessary evil.
+
+---
+
 **Quick links**: [Maven repo](http://cherry.gserv.me/repos/maven/) | [Ivy repo](http://cherry.gserv.me/repos/ivy/) | [JavaDocs](http://cherry.gserv.me/docs/com.archivesmc.archblock/) | [Valid Git tags](https://github.com/TheArchives/ArchBlock/tags)
 
 So, you're looking to integrate your plugin with ArchBlock? Look no further!
@@ -28,7 +36,7 @@ repositories {
 
 dependencies {
     // ...
-    compile "com.archivesmc.archblock:ArchBlock:0.0.3"
+    compile "com.archivesmc.archblock:ArchBlock:0.1.1"
 }
 ```
 
@@ -49,7 +57,7 @@ dependencies {
         <dependency>
             <groupId>com.archivesmc.archblock</groupId>
             <artifactId>ArchBlock</artifactId>
-            <version>0.0.3</version>
+            <version>0.1.1</version>
         </dependency>
     <dependencies>
 ```
@@ -101,7 +109,7 @@ for ArchBlock, this may be the route you want to take.
 
   ```java
   // ...
-  import com.archivesmc.archblock.Plugin;
+  import com.archivesmc.archblock.wrapped.bukkit.BukkitPlugin;
 
   public class ArchBlockIntegration {
       private MyPlugin plugin;
@@ -109,7 +117,7 @@ for ArchBlock, this may be the route you want to take.
 
       public ArchBlockIntegration(Myplugin plugin) {
           this.plugin = plugin;
-          Plugin archBlockPlugin = (Plugin) this.plugin.getServer().getPluginManager().getPlugin("ArchBlock");
+          BukkitPlugin archBlockPlugin = (BukkitPlugin) this.plugin.getServer().getPluginManager().getPlugin("ArchBlock");
           this.archBlockApi = archBlockPlugin.getApi();
       }
 
@@ -168,7 +176,7 @@ If your plugin requires ArchBlock to function, this may be the route for you.
 
   ```java
   // ...
-  import com.archivesmc.archblock.Plugin;
+  import com.archivesmc.archblock.wrapped.bukkit.BukkitPlugin;
 
   public class MyPlugin extends JavaPlugin {
       // ...
@@ -188,8 +196,8 @@ If your plugin requires ArchBlock to function, this may be the route for you.
       public boolean setupArchBlock() {
           JavaPlugin p = this.getServer().getPluginManager().getPlugin("ArchBlock");
 
-          if (p instanceof Plugin) {
-              this.archBlockApi = ((Plugin) p).getApi();
+          if (p instanceof BukkitPlugin) {
+              this.archBlockApi = ((BukkitPlugin) p).getApi();
               return true;
           } else {
               return false;
