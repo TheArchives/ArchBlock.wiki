@@ -1,6 +1,6 @@
 # Warning!
 
-Since ArchBlock 0.1.1, in preparation for Sponge support, the API now takes a set of abstracted wrapper classes instead of plain Bukkit classes. You can find information on this [on the JavaDocs](http://cherry.gserv.me/docs/com.archivesmc.archblock/index.html?com/archivesmc/archblock/api/ArchBlock.html). Note that the Bukkit versions of these classes simply take the Bukkit equivalent as a single argument in the constructor.
+Since ArchBlock 0.1.1, in preparation for Sponge support, the API now takes a set of abstracted wrapper classes instead of plain Bukkit classes. You can find information on this [on the JavaDocs](http://cherry.gserv.me/docs/com.archivesmc.archblock/index.html?com/archivesmc/archblock/wrappers/package-summary.html). Note that the Bukkit versions of these classes simply take the Bukkit equivalent as a single argument in the constructor.
 
 If you have plugins that already support this, **you will need to update them**. We apologise in advance for the annoyance this will inevitably cause, but it's a necessary evil.
 
